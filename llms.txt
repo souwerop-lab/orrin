@@ -1,0 +1,37 @@
+# Orrin Trails
+
+> Five- to seven-day guided trips for four to eight people: Albanian Alps and Riviera, Lofoten, Ha Giang. Local guides and family guesthouses. Demo project, fictional company.
+
+## About
+
+Boutique tour operator running small-group guided trips of five to seven days in Albania, Norway and Vietnam. Groups of four to eight, salaried local guides, family-run guesthouses.
+
+- Location: Shkodër, Albania
+- Area served: Albania, Norway, Vietnam
+- Price range: $$$
+
+## Services and prices
+
+- Albanian Alps: Shkodër to Berat (6 days): Valbona Pass on foot, Koman Lake ferry, Berat. Moderate, up to 8 guests. — from 1,490 USD
+- Albanian Riviera and the Stone Cities (5 days): Gjirokastër, Blue Eye spring, Ksamil, Himarë, Llogara. Easy, up to 8 guests. — from 1,190 USD
+- Lofoten, Slowly (6 days): Fishing villages, beaches and the Ryten ridge in Norway. Moderate, up to 8 guests. — from 2,390 USD
+- Ha Giang Loop and Ba Be Lake (7 days): Karst plateau roads, homestays and a market day in northern Vietnam. Moderate, up to 8 guests. — from 1,390 USD
+
+## Contact
+
+- Email: hello@orrintrails.example
+- Address: Shkodër, Albania
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/orrin/): Orrin Trails — walking trips in Albania, Norway and Vietnam
+- [About and guides — Orrin Trails](https://souwerop-lab.github.io/orrin/about.html)
+- [Albanian Alps: Shkodër to Berat — 6 days · Orrin Trails](https://souwerop-lab.github.io/orrin/albanian-alps.html)
+- [Albanian Riviera and the Stone Cities — 5 days · Orrin Trails](https://souwerop-lab.github.io/orrin/albanian-riviera.html)
+- [Request a place — Orrin Trails](https://souwerop-lab.github.io/orrin/book.html)
+- [Questions and practical info — Orrin Trails](https://souwerop-lab.github.io/orrin/faq.html)
+- [Ha Giang Loop and Ba Be Lake — 7 days · Orrin Trails](https://souwerop-lab.github.io/orrin/ha-giang-loop.html)
+- [Trips 2027 — Orrin Trails](https://souwerop-lab.github.io/orrin/journeys.html)
+- [Lofoten, Slowly — 6 days · Orrin Trails](https://souwerop-lab.github.io/orrin/lofoten-slowly.html)
+- [Privacy policy — Orrin Trails](https://souwerop-lab.github.io/orrin/privacy.html)
+- [Booking terms — Orrin Trails](https://souwerop-lab.github.io/orrin/terms.html)

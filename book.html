@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a place — Orrin Trails</title>
+<link rel="canonical" href="https://souwerop-lab.github.io/orrin/book.html">
+<meta name="description" content="Send a booking request for an Orrin Trails trip: choose a date, number of travellers and room type. Demo form, nothing is charged.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://souwerop-lab.github.io/orrin/book.html"><meta property="og:site_name" content="Orrin Trails"><meta property="og:title" content="Request a place — Orrin Trails"><meta property="og:description" content="Send a booking request for an Orrin Trails trip: choose a date, number of travellers and room type. Demo form, nothing is charged."><meta property="og:image" content="https://souwerop-lab.github.io/orrin/assets/og.jpg"><meta name="twitter:card" content="summary_large_image">
+
+<meta name="theme-color" content="#0C1311">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css?v=mxzv3hau">
+<link rel="stylesheet" href="assets/style.css?v=mxzv3hau">
+
+</head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <a class="logo" href="index.html"><svg class="mark" viewBox="0 0 28 16" width="28" height="16" aria-hidden="true"><path d="M2 13 C8 13 8 3 14 3 S21 13 26 13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="0.1 4"/><circle cx="26" cy="13" r="2" fill="currentColor"/></svg><span>Orrin<b>Trails</b></span></a>
+  <nav class="glass nav" aria-label="Main">
+    <a href="journeys.html">TRIPS</a><a href="about.html#guides">GUIDES</a><a href="faq.html#practical">PRACTICAL</a><a href="faq.html">FAQ</a>
+  </nav>
+  <a class="glass cta-pill" href="book.html">BOOK A PLACE</a>
+  <button class="menu-btn glass" type="button" aria-expanded="false" aria-controls="mnav"><span>Menu</span></button>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <nav aria-label="Mobile">
+    <a href="index.html">Home</a>
+    <a href="journeys.html">Trips</a><a href="about.html#guides">Guides</a><a href="faq.html#practical">Practical</a><a href="faq.html">Faq</a>
+    <a href="about.html">About</a>
+    <a class="mnav-cta" href="book.html">Book a place</a>
+  </nav>
+</div>
+<main id="main">
+
+<section class="phead dark compact" aria-labelledby="h1">
+  <div class="phead-bg" aria-hidden="true"><img src="assets/img/a6-berat-800.webp" srcset="assets/img/a6-berat-480.webp 480w, assets/img/a6-berat-800.webp 800w, assets/img/a6-berat-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="" decoding="async"></div>
+  <div class="wrap"><p class="crumb"><a href="index.html">Home</a> / Book</p><h1 id="h1">Request a place</h1><p class="lede">Nothing is charged today: we confirm availability within two working days and then send the deposit link.</p></div>
+</section>
+<section class="sec sec-light book">
+  <div class="wrap bgrid">
+    <form id="bform" class="bform" novalidate>
+      <ol class="steps" aria-label="Progress"><li class="on" data-s="1"><span>1</span> Trip</li><li data-s="2"><span>2</span> Travellers</li><li data-s="3"><span>3</span> Details</li><li data-s="4"><span>4</span> Review</li></ol>
+
+      <fieldset class="step" data-s="1">
+        <legend>Choose a trip and a date</legend>
+        <div class="field"><label for="f-tour">Trip</label><select id="f-tour" name="tour" required><option value="albanian-alps">Albanian Alps: Shkodër to Berat · 6 days</option><option value="albanian-riviera">Albanian Riviera and the Stone Cities · 5 days</option><option value="lofoten-slowly">Lofoten, Slowly · 6 days</option><option value="ha-giang-loop">Ha Giang Loop and Ba Be Lake · 7 days</option></select><p class="err" data-for="f-tour"></p></div>
+        <div class="field"><span class="lab" id="lab-date">Departure</span><div class="radios" id="f-date" role="radiogroup" aria-labelledby="lab-date"></div><p class="err" data-for="f-date"></p></div>
+      </fieldset>
+
+      <fieldset class="step" data-s="2" hidden>
+        <legend>Who is coming?</legend>
+        <div class="field"><span class="lab" id="lab-n">Number of travellers</span>
+          <div class="stepper" role="group" aria-labelledby="lab-n"><button type="button" id="n-minus" aria-label="One fewer traveller">−</button><output id="n-out" aria-live="polite">2</output><button type="button" id="n-plus" aria-label="One more traveller">+</button></div>
+          <p class="hint" id="n-hint"></p><p class="err" data-for="n-out"></p></div>
+        <div class="field"><span class="lab" id="lab-room">Rooms</span>
+          <div class="radios" role="radiogroup" aria-labelledby="lab-room">
+            <label class="radio"><input type="radio" name="room" value="twin" checked><span><b>Twin share</b><small>We pair you with another guest if you travel alone. If we find no partner, you choose: pay the single supplement or move to another date.</small></span></label>
+            <label class="radio"><input type="radio" name="room" value="single"><span><b>Own room</b><small id="single-hint"></small></span></label>
+          </div></div>
+      </fieldset>
+
+      <fieldset class="step" data-s="3" hidden>
+        <legend>Your details</legend>
+        <div class="row2">
+          <div class="field"><label for="f-name">Full name (lead traveller)</label><input maxlength="120" id="f-name" name="name" autocomplete="name" required><p class="err" data-for="f-name"></p></div>
+          <div class="field"><label for="f-country">Country of residence</label><input id="f-country" name="country" autocomplete="country-name" required><p class="err" data-for="f-country"></p></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="f-email">Email</label><input maxlength="120" id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required><p class="err" data-for="f-email"></p></div>
+          <div class="field"><label for="f-phone">Phone, with country code</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+44 7700 900123" required><p class="err" data-for="f-phone"></p></div>
+        </div>
+        <div class="field"><label for="f-notes">Other travellers, diet, allergies <span class="opt">(optional)</span></label><textarea id="f-notes" name="notes" rows="3" maxlength="600" placeholder="Names and ages of the other travellers, diet, allergies"></textarea><span class="hint">All guests must be 14 or older.</span></div>
+        <div class="field"><label class="check"><input type="checkbox" id="f-ins" name="ins" required><span>I will have travel insurance that covers medical costs, evacuation and cancellation before I pay the balance.</span></label><p class="err" data-for="f-ins"></p></div>
+        <div class="field"><label class="check"><input type="checkbox" id="f-privacy" name="privacy" required><span>I have read the <a href="privacy.html" target="_blank" rel="noopener">privacy policy</a> and agree to be contacted about this request.</span></label><p class="err" data-for="f-privacy"></p></div>
+      </fieldset>
+
+      <fieldset class="step" data-s="4" hidden>
+        <legend>Check and send</legend>
+        <dl class="review" id="review"></dl>
+        <p class="hint">This is a demo: the request is not sent anywhere and no payment is taken.</p>
+      </fieldset>
+
+      <div class="bnav"><button type="button" class="btn-ghost" id="b-back" hidden>Back</button><button type="button" class="btn-dark" id="b-next">Continue</button></div>
+    </form>
+
+    <div class="done" id="done" hidden tabindex="-1">
+      <p class="tick"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></p><h2>Request received</h2>
+      <p>Reference <b id="ref"></b>. We will email <b id="done-mail"></b> within two working days to confirm places and send the deposit link.</p>
+      <dl class="review" id="done-sum"></dl>
+      <ol class="next"><li>We confirm your places and the room plan.</li><li>You pay the 20% deposit by card or bank transfer.</li><li>Sixty days before departure you pay the balance and send your insurance policy number.</li></ol>
+      <p class="done-act"><button type="button" class="btn-ghost" id="b-change">Change details</button> <a class="btn-dark" href="journeys.html">Back to trips</a></p>
+    </div>
+
+    <aside class="summary" id="summary" aria-label="Price summary"><h2>Your trip</h2><div id="sum-body"></div></aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap fgrid">
+    <div class="fbrand"><a class="logo" href="index.html"><svg class="mark" viewBox="0 0 28 16" width="28" height="16" aria-hidden="true"><path d="M2 13 C8 13 8 3 14 3 S21 13 26 13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="0.1 4"/><circle cx="26" cy="13" r="2" fill="currentColor"/></svg><span>Orrin<b>Trails</b></span></a>
+      <p>Small-group trips of five to seven days in Albania, Norway and Vietnam. Eight guests at most, local guides, family-run places to sleep.</p></div>
+    <div><h2 class="fh">Trips</h2><ul><li><a href="albanian-alps.html">Albanian Alps</a></li><li><a href="albanian-riviera.html">Albanian Riviera</a></li><li><a href="lofoten-slowly.html">Lofoten</a></li><li><a href="ha-giang-loop.html">Ha Giang Loop</a></li><li><a href="journeys.html">All trips</a></li></ul></div>
+    <div><h2 class="fh">Before you book</h2><ul><li><a href="faq.html">Questions</a></li><li><a href="faq.html#practical">Practical info</a></li><li><a href="about.html#guides">Guides</a></li><li><a href="book.html">Booking request</a></li></ul></div>
+    <div><h2 class="fh">Contact</h2><ul><li><a href="about.html#contact">hello@orrintrails.example</a></li><li>Office hours Mon–Fri, 09:00–⁠17:00 CET</li><li><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></li></ul></div>
+  </div>
+  <div class="wrap fnote"><p>Demo project. The company is fictional. Photographs are AI-generated for this demo; guides, guests and reviews are invented examples.</p></div>
+</footer>
+<script src="assets/vendor/gsap.min.js?v=mxzv3hau" defer></script>
+<script src="assets/app.js?v=mxzv3hau" defer></script>
+<script>window.ORRIN={"tours":[{"slug":"albanian-alps","title":"Albanian Alps: Shkodër to Berat","days":6,"price":1490,"single":240,"max":8,"deps":[{"d":"2027-06-12","s":3,"label":"12–17 Jun 2027"},{"d":"2027-07-17","s":8,"label":"17–22 Jul 2027"},{"d":"2027-09-04","s":5,"label":"4–9 Sep 2027"},{"d":"2027-09-18","s":0,"label":"18–23 Sep 2027"}]},{"slug":"albanian-riviera","title":"Albanian Riviera and the Stone Cities","days":5,"price":1190,"single":180,"max":8,"deps":[{"d":"2027-05-22","s":6,"label":"22–26 May 2027"},{"d":"2027-06-26","s":2,"label":"26–30 Jun 2027"},{"d":"2027-09-11","s":8,"label":"11–15 Sep 2027"},{"d":"2027-09-25","s":7,"label":"25–29 Sep 2027"}]},{"slug":"lofoten-slowly","title":"Lofoten, Slowly","days":6,"price":2390,"single":420,"max":8,"deps":[{"d":"2027-06-19","s":4,"label":"19–24 Jun 2027"},{"d":"2027-08-14","s":8,"label":"14–19 Aug 2027"},{"d":"2027-09-11","s":6,"label":"11–16 Sep 2027"},{"d":"2027-09-25","s":8,"label":"25–30 Sep 2027"}]},{"slug":"ha-giang-loop","title":"Ha Giang Loop and Ba Be Lake","days":7,"price":1390,"single":190,"max":8,"deps":[{"d":"2027-03-09","s":7,"label":"9–15 Mar 2027"},{"d":"2027-04-13","s":5,"label":"13–19 Apr 2027"},{"d":"2027-10-12","s":8,"label":"12–18 Oct 2027"},{"d":"2027-11-09","s":3,"label":"9–15 Nov 2027"}]}],"deposit":0.2};</script>
+</body>
+</html>
